@@ -49,12 +49,16 @@ def load_preds(exp: str) -> list[dict]:
 
 
 def sent_wer(ref: str, hyp: str) -> float:
-    """句级 WER；两边都空视为 0，参考非空而输出空视为 1。"""
+    """句级 WER；两边都空视为 0，参考非空而输出空视为 1。
+
+    入参 ref/hyp 在主流程中已各自归一化一次，这里用 normalize=False，
+    避免 1.0.1 非严格幂等（如 "the 3 s" -> "the 3s"）造成的二次归一化偏差。
+    """
     if not ref and not hyp:
         return 0.0
     if not ref:
         return 1.0
-    return compute_wer([ref], [hyp])["wer"]
+    return compute_wer([ref], [hyp], normalize=False)["wer"]
 
 
 def analyse(rows: list[dict]) -> dict:

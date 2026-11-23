@@ -176,12 +176,15 @@ def load_oracle() -> dict[str, float]:
         ]
         refs, sel = [], []
         for r in rows:
+            # 选择用归一化文本算句级 WER；但聚合时必须只归一化一次
+            # （1.0.1 非严格幂等，如 "the 3 s" -> "the 3s"，二次归一化会扭曲 S/D/I）。
             ref = normalize_for_wer(r["ref"])
             cands = [normalize_for_wer(c["text"]) for c in r["nbest"]]
-            scored = [(compute_wer([ref], [c])["wer"], i) for i, c in enumerate(cands)]
-            refs.append(ref)
-            sel.append(cands[min(scored)[1]])
-        res[split] = compute_wer(refs, sel)["wer"] * 100
+            scored = [(compute_wer([ref], [c], normalize=False)["wer"], i)
+                      for i, c in enumerate(cands)]
+            refs.append(r["ref"])                                  # 原始 ref
+            sel.append(r["nbest"][min(scored)[1]]["text"])         # 原始候选文本
+        res[split] = compute_wer(refs, sel)["wer"] * 100           # 单次归一化
     return res
 
 

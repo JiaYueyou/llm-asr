@@ -65,7 +65,11 @@ from common.profiler import (
     query_gpu_used_mb,
     query_process_vram_mb,
 )
-from common.text_norm import normalize_for_wer
+from common.text_norm import (
+    check_normalizer_version,
+    normalize_for_wer,
+    normalizer_version,
+)
 from route_a_ger.prompts import (
     SYSTEM_PROMPT,
     dynamic_max_new_tokens,
@@ -330,6 +334,15 @@ def main() -> int:
         datefmt="%H:%M:%S",
     )
 
+    # 评测入口强制校验口径版本（red line：全仓库统一 whisper-normalizer 1.0.1）。
+    # 版本不符直接退出，避免 0.1.x 的所有格展开口径污染 summary.csv。
+    try:
+        norm_version = check_normalizer_version()
+    except RuntimeError as exc:
+        logger.error("评测口径版本校验失败：%s", exc)
+        return 2
+    logger.info("WER 口径：whisper-normalizer %s", norm_version)
+
     split = args.nbest.stem  # e.g. "dev-clean" / "test-clean"
     records = load_nbest(args.nbest, args.max_samples)
     logger.info(
@@ -418,6 +431,24 @@ def main() -> int:
     )
     base = args.out_dir / exp_name
     base.mkdir(parents=True, exist_ok=True)
+
+    # 评测元数据落盘：记录 WER 口径版本，便于事后审计与跨环境复现。
+    eval_meta = {
+        "exp_name": exp_name,
+        "split": split,
+        "backend": args.backend,
+        "model": args.model,
+        "quant_mode": quant_label,
+        "template": args.template,
+        "lora_path": args.lora_path,
+        "n_samples": len(records),
+        "whisper_normalizer_version": normalizer_version(),
+    }
+    (base / "eval_meta.json").write_text(
+        json.dumps(eval_meta, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    logger.info("评测元数据：%s", base / "eval_meta.json")
+
     ckpt_file = checkpoint_path(base)
     if args.resume:
         record_ids = {r["id"] for r in records}

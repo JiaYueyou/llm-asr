@@ -85,11 +85,11 @@
         "rewrite_rate": 0.5396,
         "rewritten": 1586,
         "improved": 778,
-        "worsened": 211,
-        "changed_neutral": 597,
+        "worsened": 212,
+        "changed_neutral": 596,
         "improve_share_of_rewrites": 0.4905,
-        "worsen_share_of_rewrites": 0.133,
-        "mean_delta_wer_pts": 1.128
+        "worsen_share_of_rewrites": 0.1337,
+        "mean_delta_wer_pts": 1.125
       },
       "Q4_K_M": {
         "n": 2939,

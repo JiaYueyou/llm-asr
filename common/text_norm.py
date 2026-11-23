@@ -12,7 +12,12 @@
 
 from __future__ import annotations
 
+import importlib.metadata
 import re
+
+# 全仓库统一 WER 口径：whisper-normalizer==1.0.1（见 requirements.txt）。
+# 评测入口据此校验，避免 0.1.x 的所有格展开口径混入。
+EXPECTED_NORMALIZER_VERSION = "1.0.1"
 
 # whisper-normalizer 新旧版本的导入路径不同：
 #   - 顶层导出（部分版本）
@@ -23,6 +28,30 @@ except ImportError:  # pragma: no cover - 取决于安装版本
     from whisper_normalizer.english import EnglishTextNormalizer
 
 _normalizer = EnglishTextNormalizer()
+
+
+def normalizer_version() -> str:
+    """返回已安装 whisper-normalizer 的发行版版本号（如 ``1.0.1``）。"""
+    try:
+        return importlib.metadata.version("whisper-normalizer")
+    except importlib.metadata.PackageNotFoundError:  # pragma: no cover
+        import whisper_normalizer
+
+        return getattr(whisper_normalizer, "__version__", "unknown")
+
+
+def check_normalizer_version(expected: str = EXPECTED_NORMALIZER_VERSION) -> str:
+    """校验已安装版本严格等于 ``expected``，不符则抛 RuntimeError。
+
+    返回实际版本号，便于调用方写入评测元数据。
+    """
+    version = normalizer_version()
+    if version != expected:
+        raise RuntimeError(
+            f"whisper-normalizer 版本为 {version}，评测口径要求严格等于 {expected}；"
+            f"0.1.x 会把所有格 shelley's 展开为 shelley is，与 1.0.1 口径不可比。"
+        )
+    return version
 
 # Qwen3 思考模式标签：闭合（ 是 enable_thinking=False 时 Qwen3 模板注入的空标签。
 _THINK_TAG_RE = re.compile(r"<think>.*?</think>\s*", re.DOTALL)

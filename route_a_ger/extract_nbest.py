@@ -41,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from common.metrics import append_summary_row, compute_wer  # noqa: E402
 from common.profiler import InferenceProfiler, cuda_cleanup  # noqa: E402
+from common.text_norm import check_normalizer_version  # noqa: E402
 
 logger = logging.getLogger("extract_nbest")
 
@@ -210,6 +211,14 @@ def main() -> int:
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
         datefmt="%H:%M:%S",
     )
+
+    # 评测口径版本校验（声学基线 WER 与 GER 共用同一 normalizer）
+    try:
+        norm_version = check_normalizer_version()
+    except RuntimeError as exc:
+        logger.error("评测口径版本校验失败：%s", exc)
+        return 2
+    logger.info("WER 口径：whisper-normalizer %s", norm_version)
 
     manifest = args.manifest or Path(f"data/manifests/{args.split}.jsonl")
     records = [json.loads(l) for l in open(manifest, encoding="utf-8")]
