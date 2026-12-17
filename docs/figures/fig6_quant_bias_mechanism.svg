@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 636" width="1160" height="636">
+  <defs>
+    <style>
+      .font-base {
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      }
+      .panel-badge {
+        font-size: 13px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+      .panel-title {
+        font-size: 15px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .card-title {
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .card-sub {
+        font-size: 12.5px;
+        font-weight: 400;
+        fill: #526071;
+      }
+      .plot-label {
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .pill-text {
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .sample-text {
+        font-size: 12.5px;
+        font-weight: 500;
+      }
+      .bar-label {
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .bar-val {
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .ratio-text {
+        font-size: 12.5px;
+        font-weight: 600;
+      }
+      .mit-title {
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .mit-text {
+        font-size: 12.5px;
+        font-weight: 400;
+        fill: #475569;
+      }
+      .flow-note {
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #7D5424;
+      }
+      .metric-key {
+        font-size: 13px;
+        font-weight: 500;
+        fill: #526071;
+      }
+      .metric-val {
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .formula-text {
+        font-size: 13.5px;
+        font-weight: 600;
+        fill: #5C4B37;
+      }
+    </style>
+
+    <filter id="card-shadow" x="-3%" y="-4%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.04" />
+    </filter>
+
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4A6B8A" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4A7C74" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B07D42" />
+    </marker>
+    <marker id="arrow-mini-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#4A6B8A" />
+    </marker>
+    <marker id="arrow-mini-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#4A7C74" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1160" height="636" fill="#FFFFFF" />
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="20" y="18" width="546" height="416" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="36" y="30" width="24" height="22" rx="5" fill="#4A6B8A" />
+    <text x="48" y="45.5" text-anchor="middle" class="panel-badge">a</text>
+    <text x="68" y="46.5" class="panel-title">NF4：逐块正态分位量化 → 偏插入退化</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="64" width="514" height="114" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="52" y="96" class="card-title" fill="#2E4A66">① 权重空间：块尺度抬高</text>
+    <text x="52" y="124" class="card-sub">逐块正态分位量化，由块内最大值定尺度</text>
+    <text x="52" y="148" class="card-sub">尺度估计误差系统性抬高权重有效幅值</text>
+
+    
+    <rect x="314" y="76" width="222" height="90" rx="6" fill="#F7F8FA" />
+    <path d="M 342 150 C 370 150, 392 98, 425 98 C 458 98, 480 150, 508 150" fill="#DCE6F0" opacity="0.7" />
+    <line x1="324" y1="150" x2="526" y2="150" stroke="#94A3B8" stroke-width="1.2" />
+    <g stroke="#4A6B8A" stroke-width="1.4">
+      <line x1="425" y1="140" x2="425" y2="155" />
+      <line x1="414" y1="142" x2="414" y2="155" />
+      <line x1="436" y1="142" x2="436" y2="155" />
+      <line x1="399" y1="142" x2="399" y2="155" />
+      <line x1="451" y1="142" x2="451" y2="155" />
+      <line x1="378" y1="142" x2="378" y2="155" />
+      <line x1="472" y1="142" x2="472" y2="155" />
+      <line x1="348" y1="142" x2="348" y2="155" />
+      <line x1="502" y1="142" x2="502" y2="155" />
+      <line x1="328" y1="140" x2="328" y2="155" />
+      <line x1="521" y1="140" x2="521" y2="155" />
+    </g>
+    <circle cx="521" cy="146" r="3.6" fill="#4A6B8A" />
+    <line x1="466" y1="120" x2="517" y2="120" stroke="#4A6B8A" stroke-width="1.4" marker-end="url(#arrow-mini-slate)" />
+    <text x="488" y="109" text-anchor="middle" class="plot-label" fill="#4A6B8A">absmax 抬高</text>
+
+    
+    <line x1="293" y1="178" x2="293" y2="196" stroke="#4A6B8A" stroke-width="1.5" marker-end="url(#arrow-slate)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="200" width="514" height="92" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="52" y="227" class="card-title" fill="#2E4A66">② 生成表现：复读与加词</text>
+    <rect x="436" y="210" width="98" height="22" rx="11" fill="#EEF3F8" />
+    <text x="485" y="225" text-anchor="middle" class="pill-text" fill="#4A6B8A">多生成 Token</text>
+
+    
+    <rect x="52" y="242" width="482" height="36" rx="5" fill="#F7F8FA" />
+    <text x="64" y="264.5" class="sample-text" fill="#1E293B">is that really the only reason</text>
+    <rect x="256" y="248" width="268" height="24" rx="4" fill="#DCE6F0" />
+    <text x="264" y="264.5" class="sample-text" font-weight="700" fill="#2E4A66">is that eally the only reason ...</text>
+
+    
+    <line x1="293" y1="292" x2="293" y2="310" stroke="#4A6B8A" stroke-width="1.5" marker-end="url(#arrow-slate)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="314" width="514" height="104" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="52" y="338" class="mit-title" fill="#1E293B">③ 误差分化（test-clean 词数）</text>
+
+    
+    <text x="52" y="362" class="bar-label" fill="#4A6B8A">I</text>
+    <rect x="70" y="349" width="156" height="15" rx="3.5" fill="#4A6B8A" />
+    <text x="234" y="361.5" class="bar-val" fill="#2E4A66">679</text>
+
+    <text x="52" y="384" class="bar-label" fill="#64748B">D</text>
+    <rect x="70" y="371" width="64" height="15" rx="3.5" fill="#CBD5E1" />
+    <text x="142" y="383.5" class="bar-val" fill="#526071">278</text>
+
+    <text x="52" y="407" class="ratio-text" fill="#2E4A66">I/D = 2.44 (clean) · 1.66 (other)</text>
+
+    
+    <line x1="308" y1="326" x2="308" y2="406" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <text x="324" y="340" class="mit-title" fill="#2E4A66">工程缓解路径（可部分拦截）</text>
+    <text x="324" y="368" class="mit-text">• 解码期：repetition_penalty 压制</text>
+    <text x="324" y="394" class="mit-text">• 后处理：词级近似重复截断</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="594" y="18" width="546" height="416" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="610" y="30" width="24" height="22" rx="5" fill="#4A7C74" />
+    <text x="622" y="45.5" text-anchor="middle" class="panel-badge">b</text>
+    <text x="642" y="46.5" class="panel-title">Q4_K_M：K-quant 混合网格 → 偏删除退化</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="610" y="64" width="514" height="114" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="626" y="96" class="card-title" fill="#2E5650">① 权重空间：粗网格压零</text>
+    <text x="626" y="124" class="card-sub">K-quant 混合分组尺度，量化网格较粗</text>
+    <text x="626" y="148" class="card-sub">长尾与低幅值权重被压向零附近</text>
+
+    
+    <rect x="888" y="76" width="222" height="90" rx="6" fill="#F7F8FA" />
+    <rect x="971" y="90" width="56" height="58" rx="4" fill="#DCEBE8" opacity="0.9" />
+    <line x1="898" y1="150" x2="1100" y2="150" stroke="#94A3B8" stroke-width="1.2" />
+    <g stroke="#4A7C74" stroke-width="1.5">
+      <line x1="912" y1="141" x2="912" y2="155" />
+      <line x1="941" y1="141" x2="941" y2="155" />
+      <line x1="970" y1="141" x2="970" y2="155" />
+      <line x1="999" y1="137" x2="999" y2="155" stroke-width="2" />
+      <line x1="1028" y1="141" x2="1028" y2="155" />
+      <line x1="1057" y1="141" x2="1057" y2="155" />
+      <line x1="1086" y1="141" x2="1086" y2="155" />
+    </g>
+    <line x1="952" y1="126" x2="991" y2="126" stroke="#4A7C74" stroke-width="1.4" marker-end="url(#arrow-mini-teal)" />
+    <line x1="1046" y1="126" x2="1007" y2="126" stroke="#4A7C74" stroke-width="1.4" marker-end="url(#arrow-mini-teal)" />
+    <text x="999" y="109" text-anchor="middle" class="plot-label" fill="#4A7C74">近零压零</text>
+
+    
+    <line x1="867" y1="178" x2="867" y2="196" stroke="#4A7C74" stroke-width="1.5" marker-end="url(#arrow-teal)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="610" y="200" width="514" height="92" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="626" y="227" class="card-title" fill="#2E5650">② 生成表现：截断与粘连</text>
+    <rect x="1002" y="210" width="106" height="22" rx="11" fill="#EDF5F3" />
+    <text x="1055" y="225" text-anchor="middle" class="pill-text" fill="#4A7C74">输出 &lt;60% 长度</text>
+
+    
+    <rect x="626" y="242" width="482" height="36" rx="5" fill="#F7F8FA" />
+    <text x="638" y="264.5" class="sample-text" fill="#94A3B8" text-decoration="line-through">she put her hand to it and became</text>
+    <text x="874" y="264.5" class="sample-text" fill="#64748B">→</text>
+    <rect x="896" y="248" width="104" height="24" rx="4" fill="#DCEBE8" />
+    <text x="948" y="264.5" text-anchor="middle" class="sample-text" font-weight="700" fill="#2E5650">ghostly pale</text>
+
+    
+    <line x1="867" y1="292" x2="867" y2="310" stroke="#4A7C74" stroke-width="1.5" marker-end="url(#arrow-teal)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="610" y="314" width="514" height="104" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="626" y="338" class="mit-title" fill="#1E293B">③ 误差分化（test-clean 词数）</text>
+
+    
+    <text x="626" y="362" class="bar-label" fill="#64748B">I</text>
+    <rect x="644" y="349" width="58" height="15" rx="3.5" fill="#CBD5E1" />
+    <text x="710" y="361.5" class="bar-val" fill="#526071">253</text>
+
+    <text x="626" y="384" class="bar-label" fill="#4A7C74">D</text>
+    <rect x="644" y="371" width="153" height="15" rx="3.5" fill="#4A7C74" />
+    <text x="805" y="383.5" class="bar-val" fill="#2E5650">666</text>
+
+    <text x="626" y="407" class="ratio-text" fill="#2E5650">I/D = 0.38 (clean) · 0.54 (other)</text>
+
+    
+    <line x1="882" y1="326" x2="882" y2="406" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <text x="898" y="340" class="mit-title" fill="#2E5650">工程缓解路径（生成侧不可逆）</text>
+    <text x="898" y="368" class="mit-text">• 后处理无法恢复已丢失词汇</text>
+    <text x="898" y="394" class="mit-text">• 需提高位宽 (Q8_0) 或微调</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <line x1="293" y1="434" x2="293" y2="466" stroke="#B07D42" stroke-width="2" marker-end="url(#arrow-amber)" />
+    <text x="308" y="455" class="flow-note">在 NF4 底座挂载低秩适配器（r=16, α=32, 仅 1.003% 参数）</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="20" y="472" width="1120" height="146" rx="10" fill="#FAF4EA" stroke="#DFC9AA" stroke-width="1" />
+
+    
+    <rect x="36" y="484" width="24" height="22" rx="5" fill="#B07D42" />
+    <text x="48" y="499.5" text-anchor="middle" class="panel-badge">c</text>
+    <text x="68" y="500.5" class="panel-title" fill="#7D5424">NF4 + QLoRA 低秩重校准：重新校准 4-bit 输出分布，双向抑制插入与删除</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="516" width="328" height="88" rx="7" fill="#FFFFFF" stroke="#E5D5BE" stroke-width="1" />
+    </g>
+    <text x="200" y="544" text-anchor="middle" class="card-title" fill="#7D5424">冻结 NF4 基座 + 低秩旁路 ΔW</text>
+    <rect x="56" y="556" width="288" height="32" rx="5" fill="#FAF4EA" />
+    <text x="200" y="577" text-anchor="middle" class="formula-text">W̃ = dequant(W_NF4) + (α/r) · BA</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="384" y="516" width="360" height="88" rx="7" fill="#FFFFFF" stroke="#E5D5BE" stroke-width="1" />
+    </g>
+    <text x="400" y="539" class="card-title">test-clean</text>
+    <rect x="572" y="523" width="156" height="22" rx="11" fill="#FAF4EA" />
+    <text x="650" y="538" text-anchor="middle" class="pill-text" fill="#7D5424">WER 6.10% → 4.22%</text>
+    <line x1="400" y1="552" x2="728" y2="552" stroke="#EFE6D8" stroke-width="1" />
+    <text x="400" y="572" class="metric-key">插入错误 I</text>
+    <text x="728" y="572" text-anchor="end" class="metric-val" fill="#4A6B8A">679 → 253 (−63%)</text>
+    <text x="400" y="593" class="metric-key">删除错误 D</text>
+    <text x="728" y="593" text-anchor="end" class="metric-val" fill="#526071">278 → 202 (−27%)</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="764" y="516" width="360" height="88" rx="7" fill="#FFFFFF" stroke="#E5D5BE" stroke-width="1" />
+    </g>
+    <text x="780" y="539" class="card-title">test-other</text>
+    <rect x="946" y="523" width="162" height="22" rx="11" fill="#FAF4EA" />
+    <text x="1027" y="538" text-anchor="middle" class="pill-text" fill="#7D5424">WER 13.08% → 10.72%</text>
+    <line x1="780" y1="552" x2="1108" y2="552" stroke="#EFE6D8" stroke-width="1" />
+    <text x="780" y="572" class="metric-key">插入错误 I</text>
+    <text x="1108" y="572" text-anchor="end" class="metric-val" fill="#4A6B8A">1017 → 612 (−40%)</text>
+    <text x="780" y="593" class="metric-key">删除错误 D</text>
+    <text x="1108" y="593" text-anchor="end" class="metric-val" fill="#526071">612 → 503 (−18%)</text>
+  </g>
+</svg>

@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <style>
+      .font-base {
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      }
+      .stage-title {
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .stage-num {
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+      .card-title {
+        font-size: 15px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .card-sub {
+        font-size: 12.5px;
+        font-weight: 400;
+        fill: #526071;
+      }
+      .lane-title {
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .chip-title {
+        font-size: 14px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .chip-sub {
+        font-size: 12.5px;
+        font-weight: 400;
+        fill: #526071;
+      }
+      .pill-text {
+        font-size: 12.5px;
+        font-weight: 600;
+      }
+      .flow-label {
+        font-size: 12.5px;
+        font-weight: 600;
+        fill: #475569;
+      }
+      .flow-sub {
+        font-size: 12px;
+        font-weight: 400;
+        fill: #64748B;
+      }
+    </style>
+
+    
+    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.045" />
+    </filter>
+
+    
+    <marker id="arrow-main" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B" />
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4A6B8A" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B07D42" />
+    </marker>
+    <marker id="arrow-lavender" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6E6385" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="420" fill="#FFFFFF" />
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="20" y="20" width="248" height="380" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="36" y="34" width="24" height="22" rx="5" fill="#4A6B8A" />
+    <text x="48" y="49.5" text-anchor="middle" class="stage-num">01</text>
+    <text x="68" y="50" class="stage-title">声学解码与离线缓存</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="76" width="216" height="76" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="144" y="109" text-anchor="middle" class="card-title">原始语音输入</text>
+    <text x="144" y="133" text-anchor="middle" class="card-sub">LibriSpeech · 16 kHz</text>
+
+    
+    <line x1="144" y1="152" x2="144" y2="181" stroke="#4A6B8A" stroke-width="1.5" marker-end="url(#arrow-slate)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="186" width="216" height="76" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="144" y="219" text-anchor="middle" class="card-title">wav2vec2-base-100h</text>
+    <text x="144" y="243" text-anchor="middle" class="card-sub">CTC 声学编码</text>
+
+    
+    <line x1="144" y1="262" x2="144" y2="291" stroke="#4A6B8A" stroke-width="1.5" marker-end="url(#arrow-slate)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="296" width="216" height="82" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="144" y="330" text-anchor="middle" class="card-title">pyctcdecode</text>
+    <text x="144" y="356" text-anchor="middle" class="card-sub">Beam-32 → Top-5 候选</text>
+  </g>
+
+  
+  <g class="font-base">
+    <line x1="268" y1="224" x2="337" y2="224" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow-main)" />
+    <text x="303" y="213" text-anchor="middle" class="flow-label">JSONL</text>
+    <text x="303" y="243" text-anchor="middle" class="flow-sub">离线缓存</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="342" y="20" width="552" height="380" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="358" y="34" width="24" height="22" rx="5" fill="#4A6B8A" />
+    <text x="370" y="49.5" text-anchor="middle" class="stage-num">02</text>
+    <text x="390" y="50" class="stage-title">双后端量化 GER 推理</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="358" y="152" width="124" height="144" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="420" y="206" text-anchor="middle" class="card-title">Prompt 构造</text>
+    <text x="420" y="232" text-anchor="middle" class="card-sub">Top-5 候选列表</text>
+    <text x="420" y="256" text-anchor="middle" class="card-sub">统一指令模板</text>
+
+    
+    <path d="M 482 224 L 498 224 L 498 153 L 510 153" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-main)" />
+    <path d="M 498 224 L 498 317 L 510 317" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-main)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="514" y="74" width="352" height="162" rx="8" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="528" y="102" class="lane-title">HF + bitsandbytes</text>
+    <rect x="752" y="85" width="100" height="23" rx="11.5" fill="#EEF3F8" />
+    <text x="802" y="101" text-anchor="middle" class="pill-text" fill="#4A6B8A">Qwen3-1.7B</text>
+
+    
+    <rect x="528" y="116" width="100" height="46" rx="6" fill="#F7F8FA" stroke="#D8DEE6" stroke-width="1" />
+    <text x="578" y="136" text-anchor="middle" class="chip-title">FP16</text>
+    <text x="578" y="154" text-anchor="middle" class="chip-sub">3.4 GB</text>
+
+    <rect x="640" y="116" width="100" height="46" rx="6" fill="#F7F8FA" stroke="#D8DEE6" stroke-width="1" />
+    <text x="690" y="136" text-anchor="middle" class="chip-title">INT8</text>
+    <text x="690" y="154" text-anchor="middle" class="chip-sub">2.2 GB</text>
+
+    <rect x="752" y="116" width="100" height="46" rx="6" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="802" y="136" text-anchor="middle" class="chip-title" fill="#2E4A66">NF4</text>
+    <text x="802" y="154" text-anchor="middle" class="chip-sub" fill="#4A6B8A">1.4 GB</text>
+
+    
+    <line x1="802" y1="162" x2="802" y2="177" stroke="#B07D42" stroke-width="1.6" marker-end="url(#arrow-amber)" />
+
+    
+    <rect x="528" y="180" width="324" height="44" rx="6" fill="#FAF4EA" stroke="#B07D42" stroke-width="1.1" />
+    <text x="542" y="207" class="chip-title" fill="#7D5424">NF4 + QLoRA</text>
+    <text x="648" y="207" class="chip-sub" fill="#6E583D">r=16 · 裸挂载推理</text>
+    <text x="838" y="207" text-anchor="end" class="pill-text" fill="#B07D42">1.5 GB</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="514" y="256" width="352" height="122" rx="8" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="528" y="285" class="lane-title">llama.cpp</text>
+    <rect x="706" y="268" width="146" height="23" rx="11.5" fill="#EDF5F3" />
+    <text x="779" y="284" text-anchor="middle" class="pill-text" fill="#4A7C74">GGUF · Qwen3-1.7B</text>
+
+    
+    <rect x="528" y="304" width="156" height="58" rx="6" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1" />
+    <text x="606" y="328" text-anchor="middle" class="chip-title" fill="#2E5650">Q8_0</text>
+    <text x="606" y="350" text-anchor="middle" class="chip-sub" fill="#4A7C74">1.9 GB</text>
+
+    <rect x="696" y="304" width="156" height="58" rx="6" fill="#F7F8FA" stroke="#D8DEE6" stroke-width="1" />
+    <text x="774" y="328" text-anchor="middle" class="chip-title">Q4_K_M</text>
+    <text x="774" y="350" text-anchor="middle" class="chip-sub">1.3 GB</text>
+
+    
+    <path d="M 866 153 L 880 153 L 880 317 L 866 317" fill="none" stroke="#64748B" stroke-width="1.5" />
+  </g>
+
+  
+  <g class="font-base">
+    <line x1="880" y1="224" x2="951" y2="224" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow-main)" />
+    <text x="925" y="213" text-anchor="middle" class="flow-label">纠错文本</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="956" y="20" width="224" height="380" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="972" y="34" width="24" height="22" rx="5" fill="#6E6385" />
+    <text x="984" y="49.5" text-anchor="middle" class="stage-num">03</text>
+    <text x="1004" y="50" class="stage-title">后处理与统一评测</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="972" y="76" width="192" height="76" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="1068" y="109" text-anchor="middle" class="card-title">输出提取与防护</text>
+    <text x="1068" y="133" text-anchor="middle" class="card-sub">复读回退 · 格式清洗</text>
+
+    
+    <line x1="1068" y1="152" x2="1068" y2="181" stroke="#6E6385" stroke-width="1.5" marker-end="url(#arrow-lavender)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="972" y="186" width="192" height="76" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="1068" y="219" text-anchor="middle" class="card-title">whisper-normalizer</text>
+    <text x="1068" y="243" text-anchor="middle" class="card-sub">v1.0.1 · 单次归一化</text>
+
+    
+    <line x1="1068" y1="262" x2="1068" y2="291" stroke="#6E6385" stroke-width="1.5" marker-end="url(#arrow-lavender)" />
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="972" y="296" width="192" height="82" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="1068" y="330" text-anchor="middle" class="card-title">多维评测指标</text>
+    <text x="1068" y="356" text-anchor="middle" class="card-sub">WER · S/D/I · RTF</text>
+  </g>
+</svg>

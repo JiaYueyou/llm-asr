@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 590" width="1160" height="590">
+  <defs>
+    <style>
+      .font-base {
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      }
+      .panel-badge {
+        font-size: 13px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+      .panel-title {
+        font-size: 15px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .space-label {
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .cand-text {
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .out-text {
+        font-size: 13.5px;
+        font-weight: 700;
+      }
+      .edge-label {
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .kv-key {
+        font-size: 12.5px;
+        font-weight: 500;
+        fill: #526071;
+      }
+      .kv-val {
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .case-title {
+        font-size: 14px;
+        font-weight: 700;
+        fill: #1E293B;
+      }
+      .pill-text {
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .row-label {
+        font-size: 12.5px;
+        font-weight: 700;
+      }
+      .tok-text {
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .tok-emph {
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .legend-text {
+        font-size: 12px;
+        font-weight: 500;
+        fill: #526071;
+      }
+    </style>
+
+    <filter id="card-shadow" x="-3%" y="-4%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.04" />
+    </filter>
+
+    <marker id="arrow-lavender" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6E6385" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B07D42" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4A7C74" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1160" height="590" fill="#FFFFFF" />
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="20" y="18" width="546" height="286" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="36" y="30" width="24" height="22" rx="5" fill="#6E6385" />
+    <text x="48" y="45.5" text-anchor="middle" class="panel-badge">a</text>
+    <text x="68" y="46.5" class="panel-title">Top-5 Oracle：集合内整句选择上界</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="64" width="514" height="162" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+
+    
+    <rect x="52" y="76" width="482" height="138" rx="7" fill="#FAF9FC" stroke="#6E6385" stroke-width="1.2" stroke-dasharray="5 4" />
+    <text x="66" y="95" class="space-label" fill="#6E6385">闭合声学候选空间 H<tspan dy="3" font-size="10">5</tspan></text>
+
+    
+    <rect x="66" y="105" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="105" y="124.5" text-anchor="middle" class="cand-text" fill="#64748B">c<tspan dy="3" font-size="10">1</tspan></text>
+
+    <rect x="160" y="105" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="199" y="124.5" text-anchor="middle" class="cand-text" fill="#64748B">c<tspan dy="3" font-size="10">2</tspan></text>
+
+    <rect x="254" y="105" width="78" height="30" rx="5" fill="#F3F1F7" stroke="#6E6385" stroke-width="1.2" />
+    <text x="293" y="124.5" text-anchor="middle" class="cand-text" fill="#4C4360">c<tspan dy="3" font-size="10">3</tspan><tspan dy="-3">*</tspan></text>
+
+    <rect x="348" y="105" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="387" y="124.5" text-anchor="middle" class="cand-text" fill="#64748B">c<tspan dy="3" font-size="10">4</tspan></text>
+
+    <rect x="442" y="105" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="481" y="124.5" text-anchor="middle" class="cand-text" fill="#64748B">c<tspan dy="3" font-size="10">5</tspan></text>
+
+    
+    <line x1="293" y1="135" x2="293" y2="167" stroke="#6E6385" stroke-width="1.6" marker-end="url(#arrow-lavender)" />
+    <text x="305" y="156" class="edge-label" fill="#6E6385">argmin WER（仅整句优选）</text>
+
+    
+    <rect x="178" y="172" width="230" height="32" rx="6" fill="#F3F1F7" stroke="#6E6385" stroke-width="1.1" />
+    <text x="293" y="192.5" text-anchor="middle" class="out-text" fill="#4C4360">输出 c<tspan dy="3" font-size="10.5">3</tspan><tspan dy="-3">* ∈ H</tspan><tspan dy="3" font-size="10.5">5</tspan></text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="236" width="514" height="54" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="52" y="258" class="kv-key">test-clean Oracle</text>
+    <text x="278" y="258" text-anchor="end" class="kv-val" fill="#4C4360">4.25%</text>
+    <text x="52" y="280" class="kv-key">test-other Oracle</text>
+    <text x="278" y="280" text-anchor="end" class="kv-val" fill="#4C4360">11.16%</text>
+
+    <line x1="296" y1="245" x2="296" y2="281" stroke="#E2E8F0" stroke-width="1" />
+
+    <text x="314" y="258" class="kv-key">能力边界</text>
+    <text x="534" y="258" text-anchor="end" class="kv-val" fill="#526071">仅限集合内优选</text>
+    <text x="314" y="280" class="kv-key">全错词位</text>
+    <text x="534" y="280" text-anchor="end" class="kv-val" fill="#526071">无法跳出修复</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="594" y="18" width="546" height="286" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="610" y="30" width="24" height="22" rx="5" fill="#B07D42" />
+    <text x="622" y="45.5" text-anchor="middle" class="panel-badge">b</text>
+    <text x="642" y="46.5" class="panel-title">NF4 + QLoRA：跨候选词汇重组</text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="610" y="64" width="514" height="162" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+
+    
+    <rect x="626" y="76" width="482" height="72" rx="7" fill="#F7F8FA" stroke="#4A6B8A" stroke-width="1.2" stroke-dasharray="5 4" />
+    <text x="640" y="95" class="space-label" fill="#4A6B8A">闭合声学候选空间 H<tspan dy="3" font-size="10">5</tspan></text>
+
+    
+    <rect x="640" y="105" width="78" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="679" y="124.5" text-anchor="middle" class="cand-text" fill="#2E4A66">c<tspan dy="3" font-size="10">1</tspan></text>
+
+    <rect x="734" y="105" width="78" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="773" y="124.5" text-anchor="middle" class="cand-text" fill="#2E4A66">c<tspan dy="3" font-size="10">2</tspan></text>
+
+    <rect x="828" y="105" width="78" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="867" y="124.5" text-anchor="middle" class="cand-text" fill="#2E4A66">c<tspan dy="3" font-size="10">3</tspan></text>
+
+    <rect x="922" y="105" width="78" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="961" y="124.5" text-anchor="middle" class="cand-text" fill="#2E4A66">c<tspan dy="3" font-size="10">4</tspan></text>
+
+    <rect x="1016" y="105" width="78" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="1055" y="124.5" text-anchor="middle" class="cand-text" fill="#2E4A66">c<tspan dy="3" font-size="10">5</tspan></text>
+
+    
+    <path d="M 773 135 L 773 141 L 961 141 L 961 135" fill="none" stroke="#B07D42" stroke-width="1.3" />
+    <line x1="867" y1="135" x2="867" y2="173" stroke="#B07D42" stroke-width="1.8" marker-end="url(#arrow-amber)" />
+    <text x="879" y="166" class="edge-label" fill="#B07D42">突破边界 · 跨候选重组</text>
+
+    
+    <rect x="732" y="178" width="270" height="34" rx="6" fill="#FAF4EA" stroke="#B07D42" stroke-width="1.2" />
+    <text x="867" y="199.5" text-anchor="middle" class="out-text" fill="#7D5424">生成 y<tspan dy="3" font-size="10.5">QLoRA</tspan><tspan dy="-3"> ∉ H</tspan><tspan dy="3" font-size="10.5">5</tspan><tspan dy="-3">（词汇级重组）</tspan></text>
+
+    
+    <g filter="url(#card-shadow)">
+      <rect x="610" y="236" width="514" height="54" rx="7" fill="#FFFFFF" stroke="#E5D5BE" stroke-width="1" />
+    </g>
+    <text x="626" y="258" class="kv-key">test-clean</text>
+    <text x="852" y="258" text-anchor="end" class="kv-val" fill="#7D5424">4.22% (−0.03)</text>
+    <text x="626" y="280" class="kv-key">test-other</text>
+    <text x="852" y="280" text-anchor="end" class="kv-val" fill="#7D5424">10.72% (−0.44)</text>
+
+    <line x1="870" y1="245" x2="870" y2="281" stroke="#EFE6D8" stroke-width="1" />
+
+    <text x="888" y="258" class="kv-key">clean 跳出全对</text>
+    <text x="1108" y="258" text-anchor="end" class="kv-val" fill="#2E5650">199 条</text>
+    <text x="888" y="280" class="kv-key">other 跳出全对</text>
+    <text x="1108" y="280" text-anchor="end" class="kv-val" fill="#2E5650">155 条</text>
+  </g>
+
+  
+  
+  
+  <g class="font-base">
+    <rect x="20" y="322" width="1120" height="250" rx="10" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+
+    
+    <rect x="36" y="334" width="24" height="22" rx="5" fill="#4A7C74" />
+    <text x="48" y="349.5" text-anchor="middle" class="panel-badge">c</text>
+    <text x="68" y="350.5" class="panel-title">双测试集词级对齐实证：Top-5 全错位置由 QLoRA 跳出候选修复</text>
+
+    
+    <rect x="818" y="339" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="836" y="349.5" class="legend-text">一致词</text>
+
+    <rect x="888" y="339" width="12" height="12" rx="3" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1" />
+    <text x="906" y="349.5" class="legend-text">声学错词</text>
+
+    <rect x="970" y="339" width="12" height="12" rx="3" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.1" />
+    <text x="988" y="349.5" class="legend-text">跳出 Top-5 重组修复</text>
+
+    
+    
+    
+    <g filter="url(#card-shadow)">
+      <rect x="36" y="368" width="534" height="188" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="52" y="394" class="case-title">test-clean · 4507-16021-0015</text>
+    <rect x="426" y="378" width="128" height="22" rx="11" fill="#EDF5F3" />
+    <text x="490" y="393" text-anchor="middle" class="pill-text" fill="#2E5650">WER 0.33 → 0.00</text>
+
+    
+    <text x="52" y="439" class="row-label" fill="#526071">Beam-1</text>
+
+    <rect x="112" y="420" width="56" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="140" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">since</text>
+
+    <rect x="176" y="420" width="58" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1.1" />
+    <text x="205" y="439.5" text-anchor="middle" class="tok-emph" fill="#2E4A66">wen</text>
+
+    <rect x="242" y="420" width="46" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="265" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">has</text>
+
+    <rect x="296" y="420" width="74" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1.2" />
+    <text x="333" y="439.5" text-anchor="middle" class="tok-emph" fill="#2E4A66">malody</text>
+
+    <rect x="378" y="420" width="84" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="420" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">banished</text>
+
+    <rect x="470" y="420" width="84" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="512" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">medicine</text>
+
+    
+    <line x1="205" y1="450" x2="205" y2="499" stroke="#4A7C74" stroke-width="1.5" marker-end="url(#arrow-teal)" />
+    <line x1="333" y1="450" x2="333" y2="499" stroke="#B07D42" stroke-width="1.8" marker-end="url(#arrow-amber)" />
+
+    <rect x="345" y="466" width="206" height="22" rx="4" fill="#FAF4EA" stroke="#E5D5BE" stroke-width="0.9" />
+    <text x="448" y="481" text-anchor="middle" class="edge-label" fill="#7D5424">Top-5 仅含 malody / malodi</text>
+
+    
+    <text x="52" y="523" class="row-label" fill="#7D5424">QLoRA</text>
+
+    <rect x="112" y="504" width="56" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="140" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">since</text>
+
+    <rect x="176" y="504" width="58" height="30" rx="5" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.1" />
+    <text x="205" y="523.5" text-anchor="middle" class="tok-emph" fill="#2E5650">when</text>
+
+    <rect x="242" y="504" width="46" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="265" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">has</text>
+
+    <rect x="296" y="504" width="74" height="30" rx="5" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.3" />
+    <text x="333" y="523.5" text-anchor="middle" class="tok-emph" fill="#2E5650">malady</text>
+
+    <rect x="378" y="504" width="84" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="420" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">banished</text>
+
+    <rect x="470" y="504" width="84" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="512" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">medicine</text>
+
+    
+    
+    
+    <g filter="url(#card-shadow)">
+      <rect x="590" y="368" width="534" height="188" rx="7" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1" />
+    </g>
+    <text x="606" y="394" class="case-title">test-other · 2609-156975-0018</text>
+    <rect x="980" y="378" width="128" height="22" rx="11" fill="#EDF5F3" />
+    <text x="1044" y="393" text-anchor="middle" class="pill-text" fill="#2E5650">WER 0.38 → 0.00</text>
+
+    
+    <text x="606" y="439" class="row-label" fill="#526071">Beam-1</text>
+
+    <rect x="666" y="420" width="82" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1.1" />
+    <text x="707" y="439.5" text-anchor="middle" class="tok-emph" fill="#2E4A66">naturaly</text>
+
+    <rect x="754" y="420" width="34" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="771" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">he</text>
+
+    <rect x="794" y="420" width="98" height="30" rx="5" fill="#EEF3F8" stroke="#4A6B8A" stroke-width="1.2" />
+    <text x="843" y="439.5" text-anchor="middle" class="tok-emph" fill="#2E4A66">wentches</text>
+
+    <rect x="898" y="420" width="42" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="919" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">the</text>
+
+    <rect x="946" y="420" width="50" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="971" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">land</text>
+
+    <rect x="1002" y="420" width="34" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="1019" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">of</text>
+
+    <rect x="1042" y="420" width="66" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="1075" y="439.5" text-anchor="middle" class="tok-text" fill="#475569">midian</text>
+
+    
+    <line x1="707" y1="450" x2="707" y2="499" stroke="#4A7C74" stroke-width="1.5" marker-end="url(#arrow-teal)" />
+    <path d="M 843 450 L 843 470 L 821 470 L 821 499" fill="none" stroke="#B07D42" stroke-width="1.8" marker-end="url(#arrow-amber)" />
+    <path d="M 843 470 L 873 470 L 873 499" fill="none" stroke="#B07D42" stroke-width="1.8" marker-end="url(#arrow-amber)" />
+
+    <rect x="886" y="466" width="222" height="22" rx="4" fill="#FAF4EA" stroke="#E5D5BE" stroke-width="0.9" />
+    <text x="997" y="481" text-anchor="middle" class="edge-label" fill="#7D5424">Top-5 仅含 wentches / wentces</text>
+
+    
+    <text x="606" y="523" class="row-label" fill="#7D5424">QLoRA</text>
+
+    <rect x="666" y="504" width="82" height="30" rx="5" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.1" />
+    <text x="707" y="523.5" text-anchor="middle" class="tok-emph" fill="#2E5650">naturally</text>
+
+    <rect x="754" y="504" width="34" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="771" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">he</text>
+
+    <rect x="794" y="504" width="54" height="30" rx="5" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.3" />
+    <text x="821" y="523.5" text-anchor="middle" class="tok-emph" fill="#2E5650">went</text>
+
+    <rect x="854" y="504" width="38" height="30" rx="5" fill="#EDF5F3" stroke="#4A7C74" stroke-width="1.3" />
+    <text x="873" y="523.5" text-anchor="middle" class="tok-emph" fill="#2E5650">to</text>
+
+    <rect x="898" y="504" width="42" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="919" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">the</text>
+
+    <rect x="946" y="504" width="50" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="971" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">land</text>
+
+    <rect x="1002" y="504" width="34" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="1019" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">of</text>
+
+    <rect x="1042" y="504" width="66" height="30" rx="5" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1" />
+    <text x="1075" y="523.5" text-anchor="middle" class="tok-text" fill="#475569">midian</text>
+  </g>
+</svg>
